@@ -1,19 +1,5 @@
 const projectData=[
   {
-    "title": "Training HUB — الملف التعريفي",
-    "category": "reports_profiles",
-    "description": "تصميم ملف تعريفي يعرض الرؤية والرسالة والخدمات التدريبية، بلغة بصرية متسقة مع الهوية.",
-    "images": [
-      {
-        "src": "assets/projects/training-profile-1.webp",
-        "thumb": "assets/projects/training-profile-1-thumb.webp",
-        "width": 2400,
-        "height": 1600,
-        "alt": "Training HUB — الملف التعريفي — عرض 1"
-      }
-    ]
-  },
-  {
     "title": "Training HUB — الهوية البصرية",
     "category": "identity",
     "description": "تصميم هوية بصرية وتطبيقاتها على القرطاسية والبطاقات والمطبوعات والمواد التعريفية.",
@@ -70,7 +56,7 @@ const projectData=[
     ]
   },
   {
-    "title": "سنايا — دليل الهوية",
+    "title": "سنايا — الهوية البصرية",
     "category": "identity",
     "description": "تصميم الشعار والألوان والخطوط والأنماط وتطبيقات التغليف والقرطاسية.",
     "images": [
@@ -79,21 +65,56 @@ const projectData=[
         "thumb": "assets/projects/sanaya-1-thumb.webp",
         "width": 2400,
         "height": 1389,
-        "alt": "سنايا — دليل الهوية — عرض 1"
+        "alt": "سنايا — الهوية البصرية — عرض 1"
+      },
+      {
+        "src": "assets/projects/sanaya-2.webp",
+        "thumb": "assets/projects/sanaya-2-thumb.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "سنايا — الهوية البصرية — عرض 2"
+      },
+      {
+        "src": "assets/projects/sanaya-3.webp",
+        "thumb": "assets/projects/sanaya-3-thumb.webp",
+        "width": 1199,
+        "height": 1312,
+        "alt": "سنايا — الهوية البصرية — عرض 3"
+      },
+      {
+        "src": "assets/projects/sanaya-4.webp",
+        "thumb": "assets/projects/sanaya-4-thumb.webp",
+        "width": 1254,
+        "height": 1254,
+        "alt": "سنايا — الهوية البصرية — عرض 4"
       }
     ]
   },
   {
-    "title": "نوبل حجر — دليل الهوية",
+    "title": "نوبل حجر — الهوية البصرية",
     "category": "identity",
-    "description": "هوية مستوحاة من الحجر والعنبر، تشمل قواعد الشعار ولوحة الألوان والتطبيقات.",
+    "description": "هوية مستوحاة من الحجر والعنبر، تشمل قواعد الشعار ولوحة الألوان والتطبيقات وتغليف المسابح.",
     "images": [
       {
         "src": "assets/projects/noble-1.webp",
         "thumb": "assets/projects/noble-1-thumb.webp",
         "width": 2400,
         "height": 1923,
-        "alt": "نوبل حجر — دليل الهوية — عرض 1"
+        "alt": "نوبل حجر — الهوية البصرية — عرض 1"
+      },
+      {
+        "src": "assets/projects/noble-2.webp",
+        "thumb": "assets/projects/noble-2-thumb.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "نوبل حجر — الهوية البصرية — عرض 2"
+      },
+      {
+        "src": "assets/projects/noble-3.webp",
+        "thumb": "assets/projects/noble-3-thumb.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "نوبل حجر — الهوية البصرية — عرض 3"
       }
     ]
   },
@@ -642,6 +663,20 @@ const projectData=[
         "alt": "مجموعة الشعارات العربية — نوفمبر 2026"
       }
     ]
+  },
+  {
+    "title": "هيئة تنمية المدن — التقرير السنوي",
+    "category": "reports_profiles",
+    "description": "تصميم التقرير السنوي 2026 بغلاف وصفحات داخلية تشمل كلمة الرئيس التنفيذي والفهرس والمؤشرات والتوجهات الاستراتيجية، بلغة بصرية متسقة مع هوية الجهة.",
+    "images": [
+      {
+        "src": "assets/projects/cities-report-1.webp",
+        "thumb": "assets/projects/cities-report-1-thumb.webp",
+        "width": 2400,
+        "height": 1597,
+        "alt": "هيئة تنمية المدن — التقرير السنوي"
+      }
+    ]
   }
 ];
-const categoryLabels={"infographics": "إنفوجرافيك", "reports_profiles": "تقارير وبروفايلات", "identity": "دليل الهوية", "courses": "تصاميم دورات", "banners": "البنرات", "social": "بوستات السوشيال ميديا", "arabic-logos": "الشعارات العربية"};
+const categoryLabels={"infographics": "إنفوجرافيك", "reports_profiles": "تقارير وبروفايلات", "identity": "الهوية البصرية", "courses": "تصاميم دورات", "banners": "البنرات", "social": "بوستات السوشيال ميديا", "arabic-logos": "الشعارات العربية"};
