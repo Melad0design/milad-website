@@ -59,3 +59,54 @@ html,body{overflow-x:clip}
 /* خلفية بتوهّج ناعم عشان يبان الزجاج */
 #portfolio{background-image:radial-gradient(ellipse 520px 420px at 12% 10%,#D9673A40,transparent 70%),radial-gradient(ellipse 620px 480px at 90% 38%,#2f6fd855,transparent 70%),radial-gradient(ellipse 520px 420px at 15% 70%,#2f6fd840,transparent 70%),radial-gradient(ellipse 520px 420px at 88% 95%,#D9673A33,transparent 70%);background-size:100% 2600px;background-repeat:repeat-y}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.work-category{background:#0B1D3C}.work-category .category-heading{background:#0B1D3C}}
+
+/* ===== توحيد الألوان: نفس الكحلي للهيدر والخلفية والملفات ===== */
+:root{--page:#0a1a36}
+body,header,footer,.services,.portfolio{background-color:#0a1a36}
+footer{border-top:1px solid #ffffff1a}
+.hero:before{background:radial-gradient(ellipse at 50% 30%,#3a64a526,transparent 66%)}
+#portfolio{background-image:radial-gradient(ellipse 560px 460px at 10% 8%,#4a79c433,transparent 70%),radial-gradient(ellipse 620px 480px at 92% 40%,#4a79c433,transparent 70%),radial-gradient(ellipse 560px 460px at 12% 72%,#4a79c42b,transparent 70%),radial-gradient(ellipse 520px 420px at 90% 96%,#D9673A1f,transparent 70%)}
+.work-category{background:linear-gradient(160deg,#ffffff14,#ffffff08);border-color:#ffffff2e}
+.work-category .category-heading{background:#0a1a3666}
+.work-category .project{background:#0a1a3680}
+.category-links a{background:#ffffff0d}
+.hero{background:transparent!important}
+
+/* هيدر أصغر */
+header .header-inner{height:66px!important}
+header.scrolled .header-inner{height:54px!important}
+header .logo{transform:scale(.8);transform-origin:right center}
+header .button.small,.header-inner>.button{padding:6px 20px!important;min-height:38px!important;font-size:13px}
+.work-category .category-heading{top:58px}
+html{scroll-padding-top:76px}
+.hero:before{display:none}
+.hero{padding-top:60px}
+@media(max-width:760px){header .header-inner{height:58px!important}.work-category .category-heading{top:56px}}
+
+/* توهّج ثابت على الصفحة كلها (بدون حدود بين الأقسام) */
+#portfolio{background-image:none!important}
+body{background-image:radial-gradient(ellipse 620px 520px at 10% 18%,#4a79c433,transparent 70%),radial-gradient(ellipse 680px 560px at 92% 55%,#4a79c433,transparent 70%),radial-gradient(ellipse 560px 460px at 20% 95%,#D9673A22,transparent 70%);background-attachment:fixed;background-repeat:no-repeat}
+@media(max-width:900px){body{background-attachment:scroll}}
+.portfolio,.services,#portfolio,#services{background-color:transparent!important}
+
+/* ===== أيقونات التواصل التفاعلية ===== */
+.contact{display:block!important;text-align:center}
+.contact-copy{max-width:760px;margin:0 auto}
+.contact-copy .eyebrow{justify-content:center}
+.contact-icons{display:flex;justify-content:center;gap:22px;margin-top:44px;flex-wrap:wrap}
+.icon-btn{--c:#D9673A;display:flex;align-items:center;gap:18px;padding:16px 30px 16px 26px;border-radius:999px;color:#fff;text-decoration:none;
+  border:1.5px solid #ffffff2e;background:#ffffff10;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);position:relative;overflow:hidden;
+  transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s,background .3s}
+.icon-btn.wa{--c:#25D366}.icon-btn.xx{--c:#ffffff}
+.icon-btn:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--c) 38%,transparent),transparent 62%);opacity:0;transition:opacity .3s}
+.icon-btn:hover{transform:translateY(-6px) scale(1.03);border-color:var(--c);box-shadow:0 18px 44px color-mix(in srgb,var(--c) 30%,transparent)}
+.icon-btn:hover:before{opacity:1}
+.icon-btn:active{transform:translateY(-2px) scale(.98)}
+.icon-btn .ic{position:relative;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#ffffff14;border:1px solid #ffffff22;transition:background .3s,transform .5s cubic-bezier(.2,.8,.2,1)}
+.icon-btn .ic svg{width:28px;height:28px;fill:#fff;transition:fill .3s}
+.icon-btn:hover .ic{background:var(--c);transform:rotate(-8deg) scale(1.08)}
+.icon-btn.wa:hover .ic svg{fill:#fff}.icon-btn.xx:hover .ic svg{fill:#0a1a36}
+.icon-btn .lbl{position:relative;display:flex;flex-direction:column;text-align:start;line-height:1.35}
+.icon-btn .lbl b{font-size:20px;font-weight:600}
+.icon-btn .lbl small{font-size:13px;color:#c9d2e2}
+@media(max-width:560px){.icon-btn{width:100%;justify-content:flex-start}}
