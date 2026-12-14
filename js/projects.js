@@ -68,18 +68,11 @@ const projectData=[
         "alt": "سنايا — الهوية البصرية — عرض 1"
       },
       {
-        "src": "assets/projects/sanaya-3.webp",
-        "thumb": "assets/projects/sanaya-3-thumb.webp",
-        "width": 1199,
-        "height": 1312,
-        "alt": "سنايا — الهوية البصرية — عرض 2"
-      },
-      {
         "src": "assets/projects/sanaya-4.webp",
         "thumb": "assets/projects/sanaya-4-thumb.webp",
         "width": 1254,
         "height": 1254,
-        "alt": "سنايا — الهوية البصرية — عرض 3"
+        "alt": "سنايا — الهوية البصرية — عرض 2"
       }
     ]
   },

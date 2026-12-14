@@ -41,7 +41,7 @@
   const io = new IntersectionObserver(es => es.forEach(en => {
     if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
   }), { threshold: .08, rootMargin: '0px 0px -5% 0px' });
-  $$('.about > div, .about-copy p, .about-bottom, .service-grid article, .contact-copy > *, #contact-form, .case > *, footer .wrap').forEach((el, i) => {
+  $$('.about > div, .about-copy p, .about-bottom, .contact-copy > *, #contact-form, .case > *, footer .wrap').forEach((el, i) => {
     if (el.classList.contains('reveal-ready')) return;
     const sibs = el.parentElement ? Array.from(el.parentElement.children) : [];
     el.style.setProperty('--reveal-delay', `${(sibs.indexOf(el) % 4) * 80}ms`);
@@ -76,6 +76,31 @@
       const a = map.get(en.target); if (a) { a.classList.add('active'); a.setAttribute('aria-current', 'true'); }
     }), { rootMargin: '-45% 0px -50% 0px' });
     map.forEach((_, s) => so.observe(s));
+  }
+
+  /* بطاقات الخدمات المتراكبة: اللي ينغطّى منها يصغر ويخفت شوي */
+  const stack = $$('.stack-card');
+  if (stack.length > 1) {
+    const mq = matchMedia('(min-width:901px)');
+    const layout = raf(() => {
+      if (!mq.matches) { stack.forEach(c => { c.style.transform = ''; c.style.filter = ''; }); return; }
+      const covered = stack.map(() => 0);
+      for (let i = 0; i < stack.length - 1; i++) {
+        const next = stack[i + 1];
+        const stickyTop = parseFloat(getComputedStyle(next).top) || 0;
+        const dist = next.getBoundingClientRect().top - stickyTop;
+        const t = Math.min(Math.max(1 - dist / (innerHeight * 0.55), 0), 1);
+        for (let k = 0; k <= i; k++) covered[k] += t;
+      }
+      stack.forEach((c, i) => {
+        const v = covered[i];
+        c.style.transform = v ? `scale(${(1 - 0.035 * v).toFixed(4)})` : '';
+        c.style.filter = v ? `brightness(${(1 - 0.12 * v).toFixed(3)})` : '';
+      });
+    });
+    addEventListener('scroll', layout, { passive: true });
+    addEventListener('resize', layout);
+    layout();
   }
 
   if (!fine) return;
