@@ -1,0 +1,37 @@
+/* ===== تخصيصات ميلاد ===== */
+
+/* الهوية البصرية: عمودان جنب بعض */
+.category-identity .category-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none;margin-inline:0;gap:32px 25px}
+@media (max-width:620px){.category-identity .category-grid{grid-template-columns:1fr}}
+
+/* الهيرو: الاسم كبير على اليمين، والمساحة المقابلة زينة ضبابية */
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hero-copy{max-width:none;margin:0;text-align:right;position:relative;z-index:1}
+.hero-copy .eyebrow{width:fit-content;margin-inline:0}
+.hero h1.hero-arabic-logo{width:min(660px,100%);margin:0 0 30px}
+.hero-actions,.hero-foot{justify-content:flex-start}
+.hero-copy .intro,.hero-subtitle{margin-inline:0}
+
+.hero-visual.hero-empty{display:block!important;position:relative;align-self:stretch;min-height:460px;margin:0;isolation:isolate;pointer-events:none;
+  background:radial-gradient(180px circle at 62% 34%,#f2aa8738,transparent 70%),radial-gradient(240px circle at 28% 72%,#D9673A22,transparent 70%)}
+.hero-visual.hero-empty:before,.hero-visual.hero-empty:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.hero-visual.hero-empty:before{width:320px;height:320px;top:6%;left:10%;background:radial-gradient(circle at 40% 40%,#e78559,#D9673A 55%,#b04a24);filter:blur(78px);opacity:.5;animation:milad-float-a 14s ease-in-out infinite alternate}
+.hero-visual.hero-empty:after{width:380px;height:380px;bottom:0;left:32%;background:radial-gradient(circle at 50% 50%,#3d6bb3,#1e3c67 60%,transparent 75%);filter:blur(90px);opacity:.55;animation:milad-float-b 17s ease-in-out infinite alternate}
+@keyframes milad-float-a{from{transform:translate(0,0) scale(1)}to{transform:translate(40px,50px) scale(1.12)}}
+@keyframes milad-float-b{from{transform:translate(0,0) scale(1)}to{transform:translate(-50px,-40px) scale(1.1)}}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .hero-copy{text-align:center}
+  .hero-copy .eyebrow,.hero-copy .intro,.hero-subtitle{margin-inline:auto}
+  .hero h1.hero-arabic-logo{margin:0 auto 26px}
+  .hero-actions,.hero-foot{justify-content:center}
+  .hero-visual.hero-empty{position:absolute;inset:0;min-height:0;z-index:0;opacity:.6}
+  .hero-visual.hero-empty:before{left:-10%;top:0;width:240px;height:240px}
+  .hero-visual.hero-empty:after{left:30%;bottom:10%;width:260px;height:260px}
+}
+@media (prefers-reduced-motion:reduce){.hero-visual.hero-empty:before,.hero-visual.hero-empty:after{animation:none}}
+
+/* شعار الهيرو بخلفية شفافة، فيذوب مع الزينة */
+.hero h1.hero-arabic-logo img{mix-blend-mode:normal}
+html,body{overflow-x:clip}
