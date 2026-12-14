@@ -61,32 +61,25 @@ const projectData=[
     "description": "تصميم الشعار والألوان والخطوط والأنماط وتطبيقات التغليف والقرطاسية.",
     "images": [
       {
-        "src": "assets/projects/sanaya-1.webp",
-        "thumb": "assets/projects/sanaya-1-thumb.webp",
-        "width": 2400,
-        "height": 1389,
-        "alt": "سنايا — الهوية البصرية — عرض 1"
-      },
-      {
         "src": "assets/projects/sanaya-2.webp",
         "thumb": "assets/projects/sanaya-2-thumb.webp",
         "width": 1536,
         "height": 1024,
-        "alt": "سنايا — الهوية البصرية — عرض 2"
+        "alt": "سنايا — الهوية البصرية — عرض 1"
       },
       {
         "src": "assets/projects/sanaya-3.webp",
         "thumb": "assets/projects/sanaya-3-thumb.webp",
         "width": 1199,
         "height": 1312,
-        "alt": "سنايا — الهوية البصرية — عرض 3"
+        "alt": "سنايا — الهوية البصرية — عرض 2"
       },
       {
         "src": "assets/projects/sanaya-4.webp",
         "thumb": "assets/projects/sanaya-4-thumb.webp",
         "width": 1254,
         "height": 1254,
-        "alt": "سنايا — الهوية البصرية — عرض 4"
+        "alt": "سنايا — الهوية البصرية — عرض 3"
       }
     ]
   },
@@ -96,74 +89,18 @@ const projectData=[
     "description": "هوية مستوحاة من الحجر والعنبر، تشمل قواعد الشعار ولوحة الألوان والتطبيقات وتغليف المسابح.",
     "images": [
       {
-        "src": "assets/projects/noble-1.webp",
-        "thumb": "assets/projects/noble-1-thumb.webp",
-        "width": 2400,
-        "height": 1923,
-        "alt": "نوبل حجر — الهوية البصرية — عرض 1"
-      },
-      {
         "src": "assets/projects/noble-2.webp",
         "thumb": "assets/projects/noble-2-thumb.webp",
         "width": 1536,
         "height": 1024,
-        "alt": "نوبل حجر — الهوية البصرية — عرض 2"
+        "alt": "نوبل حجر — الهوية البصرية — عرض 1"
       },
       {
         "src": "assets/projects/noble-3.webp",
         "thumb": "assets/projects/noble-3-thumb.webp",
         "width": 1536,
         "height": 1024,
-        "alt": "نوبل حجر — الهوية البصرية — عرض 3"
-      }
-    ]
-  },
-  {
-    "title": "الوجيه للمحاماة — الملف التعريفي",
-    "category": "reports_profiles",
-    "description": "تصميم ملف تعريفي للخدمات القانونية، مع مخططات تنظيمية وتنسيق نطاق العمل والمعلومات المؤسسية.",
-    "images": [
-      {
-        "src": "assets/projects/law-profile-1.webp",
-        "thumb": "assets/projects/law-profile-1-thumb.webp",
-        "width": 2400,
-        "height": 1800,
-        "alt": "الوجيه للمحاماة — الملف التعريفي — عرض 1"
-      },
-      {
-        "src": "assets/projects/law-profile-2.webp",
-        "thumb": "assets/projects/law-profile-2-thumb.webp",
-        "width": 2400,
-        "height": 1800,
-        "alt": "الوجيه للمحاماة — الملف التعريفي — عرض 2"
-      },
-      {
-        "src": "assets/projects/law-profile-3.webp",
-        "thumb": "assets/projects/law-profile-3-thumb.webp",
-        "width": 2400,
-        "height": 1800,
-        "alt": "الوجيه للمحاماة — الملف التعريفي — عرض 3"
-      },
-      {
-        "src": "assets/projects/law-profile-4.webp",
-        "thumb": "assets/projects/law-profile-4-thumb.webp",
-        "width": 2400,
-        "height": 1800,
-        "alt": "الوجيه للمحاماة — الملف التعريفي — عرض 4"
-      },
-      {
-        "src": "assets/projects/law-profile-5.webp",
-        "thumb": "assets/projects/law-profile-5-thumb.webp",
-        "width": 2400,
-        "height": 1800,
-        "alt": "الوجيه للمحاماة — الملف التعريفي — عرض 5"
-      },
-      {
-        "src": "assets/projects/law-profile-6.webp",
-        "thumb": "assets/projects/law-profile-6-thumb.webp",
-        "width": 2400,
-        "height": 1800,
-        "alt": "الوجيه للمحاماة — الملف التعريفي — عرض 6"
+        "alt": "نوبل حجر — الهوية البصرية — عرض 2"
       }
     ]
   },

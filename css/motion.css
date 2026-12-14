@@ -1,0 +1,47 @@
+/* ===== حركة وتفاعل — ميلاد ===== */
+
+/* انتقال ناعم بين الصفحات */
+@keyframes milad-page-in{from{opacity:0}to{opacity:1}}
+body{animation:milad-page-in .5s ease backwards}
+body.leaving{opacity:0;transition:opacity .22s ease}
+
+/* شريط تقدّم القراءة */
+.scroll-progress{position:fixed;top:0;right:0;left:0;height:3px;z-index:60;pointer-events:none;
+  background:linear-gradient(270deg,#D9673A,#f2aa87);transform:scaleX(var(--p,0));transform-origin:right}
+
+/* هيدر ثابت يتقلّص عند التمرير */
+header{position:sticky;top:0;z-index:40;
+  -webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);
+  background:color-mix(in srgb,var(--page,#0B1D3C) 92%,transparent);
+  transition:box-shadow .3s,border-color .3s}
+header .header-inner{transition:height .3s ease}
+header.scrolled .header-inner{height:70px}
+header.scrolled{box-shadow:0 10px 34px #00000055}
+nav a{position:relative;transition:color .2s}
+nav a.active{color:#f2aa87}
+nav a.active:after{content:"";position:absolute;right:0;left:0;bottom:-8px;height:2px;border-radius:2px;background:#D9673A}
+
+/* بطاقات الأعمال: تكبير الصورة + إضاءة تتبع المؤشر */
+.category-grid .project{position:relative;border-radius:14px}
+.category-grid .project:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;
+  background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),#D9673A2b,transparent 62%)}
+.category-grid .project:hover:after{opacity:1}
+.category-grid .project:hover .project-image:not(.crop-two) img{transform:scale(1.045)}
+.category-grid .project.tilting{transition:transform .12s ease-out,border-color .25s,background .25s!important;will-change:transform}
+
+/* بطاقات الخدمات */
+.service-grid article.reveal-ready{transition-property:opacity,transform,border-color,background,box-shadow}
+.service-grid article.visible:hover{transform:translateY(-6px);box-shadow:0 16px 36px #00000050;transition-delay:0ms}
+.service-top svg{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.service-grid article:hover .service-top svg{transform:scale(1.1) rotate(-5deg)}
+
+/* أزرار مغناطيسية خفيفة */
+.button{will-change:translate;transition:background .2s,transform .2s,translate .25s ease-out}
+
+@media (prefers-reduced-motion:reduce){
+  body{animation:none}
+  .scroll-progress{display:none}
+  header .header-inner,header{transition:none}
+  .category-grid .project:hover .project-image:not(.crop-two) img{transform:none}
+  .service-grid article:hover .service-top svg{transform:none}
+}
