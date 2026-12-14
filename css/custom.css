@@ -37,11 +37,12 @@
 html,body{overflow-x:clip}
 
 /* ===== أقسام الأعمال كملفات كحلية (لون الهوية) بأطراف ===== */
-.work-category{position:relative;margin:0 0 28px;padding:0 36px 40px;border:1.5px solid #3a5a94;border-radius:36px;
-  background:#0B1D3C;box-shadow:0 18px 50px #00000055;scroll-margin-top:96px;transform-origin:50% 50%}
+.work-category{position:relative;margin:0 0 28px;padding:0 36px 40px;border:1.5px solid #ffffff2e;border-radius:36px;
+  background:linear-gradient(160deg,#0f2650b8,#0B1D3Ca6);-webkit-backdrop-filter:blur(22px) saturate(140%);backdrop-filter:blur(22px) saturate(140%);
+  box-shadow:inset 0 1px 0 #ffffff26,0 18px 50px #00000055;scroll-margin-top:96px;transform-origin:50% 50%}
 .work-category:after{content:"";position:absolute;inset:0;border-radius:inherit;background:#000;opacity:var(--dim,0);pointer-events:none;z-index:4}
 .work-category .category-heading{position:sticky;top:76px;z-index:3;margin:0 -36px 26px;padding:22px 36px 18px;
-  background:#0B1D3C;border-radius:34px 34px 0 0;border-bottom:1px solid #ffffff14}
+  background:#0B1D3C99;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-radius:34px 34px 0 0;border-bottom:1px solid #ffffff1a}
 .work-category .category-heading h3{font-size:clamp(28px,4vw,50px);font-weight:600;line-height:1.1}
 .work-category .category-heading>span{padding:7px 16px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff1f;color:#e6eaf2;font-size:13px}
 .work-category .project{background:#08162f99}
@@ -54,3 +55,7 @@ html,body{overflow-x:clip}
   .work-category .category-heading{margin:0 -16px 20px;padding:16px;border-radius:24px 24px 0 0;top:70px}
 }
 .service-tags{display:flex;flex-wrap:wrap;gap:8px 18px}
+
+/* خلفية بتوهّج ناعم عشان يبان الزجاج */
+#portfolio{background-image:radial-gradient(ellipse 520px 420px at 12% 10%,#D9673A40,transparent 70%),radial-gradient(ellipse 620px 480px at 90% 38%,#2f6fd855,transparent 70%),radial-gradient(ellipse 520px 420px at 15% 70%,#2f6fd840,transparent 70%),radial-gradient(ellipse 520px 420px at 88% 95%,#D9673A33,transparent 70%);background-size:100% 2600px;background-repeat:repeat-y}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.work-category{background:#0B1D3C}.work-category .category-heading{background:#0B1D3C}}
