@@ -119,3 +119,16 @@ body{background-image:radial-gradient(ellipse 620px 520px at 10% 18%,#1d3f7a2e,t
 .work-category .category-heading{background:#0B1D3Cb3}
 .work-category .project{background:#071428a6}
 .category-links a,.icon-btn{background:#0B1D3C99}
+
+/* شعار شفاف بدون مستطيل خلفية */
+.logo:before,.logo.light:before,.logo.dark:before{background-image:url('../assets/logo-hero.png')!important;filter:none!important;mix-blend-mode:normal!important}
+.hero-visual.hero-empty{background:none!important}
+header{background-color:#0B1D3Cb8!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+
+/* ===== توهّج احترافي: برتقالي هادئ أو كحلي أغمق فقط (بدون أزرق فاتح) ===== */
+body{background-image:
+ radial-gradient(ellipse 560px 460px at 12% 14%,#D9673A1f,transparent 70%),
+ radial-gradient(ellipse 760px 640px at 95% 52%,#04102440,transparent 72%),
+ radial-gradient(ellipse 520px 420px at 18% 96%,#D9673A17,transparent 70%)}
+.hero-visual.hero-empty:before{opacity:.38}
+.hero-visual.hero-empty:after{background:radial-gradient(circle at 50% 50%,#050f22,#07162f 60%,transparent 75%)!important;opacity:.9}
