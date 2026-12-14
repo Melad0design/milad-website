@@ -79,3 +79,28 @@ html,body{overflow-x:clip}
 .stack-card h3{text-align:start;width:100%}
 .stack-card .service-body{width:100%}
 .stack-card .service-tags{justify-content:flex-start}
+
+/* ===== أقسام الأعمال كملفات (بطاقات) ===== */
+.work-category{position:relative;margin:0 0 26px;padding:34px 36px 40px;border:1px solid #ffffff1c;border-radius:36px;
+  background:linear-gradient(165deg,var(--c1,#10264a),var(--c2,#0c1c38));scroll-margin-top:96px}
+.work-category:after{content:"";position:absolute;inset:0;border-radius:inherit;background:#000;opacity:var(--dim,0);pointer-events:none;transition:opacity .1s linear}
+.work-category:nth-of-type(7n+1){--c1:#10264a;--c2:#0c1c38}
+.work-category:nth-of-type(7n+2){--c1:#14305a;--c2:#0f2444}
+.work-category:nth-of-type(7n+3){--c1:#183764;--c2:#12294d}
+.work-category:nth-of-type(7n+4){--c1:#1c3d70;--c2:#152f58}
+.work-category:nth-of-type(7n+5){--c1:#20447b;--c2:#193562}
+.work-category:nth-of-type(7n+6){--c1:#244a85;--c2:#1d3b6c}
+.work-category:nth-of-type(7n){--c1:#28508f;--c2:#214175}
+.work-category .category-heading{margin-bottom:30px}
+.work-category .category-heading h3{font-size:clamp(30px,4.4vw,56px);font-weight:600;line-height:1.1}
+.work-category .category-heading>span{padding:7px 16px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff1f;color:#e6eaf2;font-size:13px}
+.work-category .project{background:#0b1d3c66}
+
+@media (min-width:901px){
+  .work-stack .work-category{position:sticky;top:110px;transform-origin:50% 50%}
+  .work-stack .work-category:last-child{margin-bottom:0}
+  .work-stack .work-category:hover{border-color:#D9673A55}
+}
+@media (max-width:900px){
+  .work-category{padding:24px 18px 28px;border-radius:26px;margin-bottom:18px}
+}
